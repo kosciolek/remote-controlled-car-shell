@@ -12,9 +12,9 @@ Values to write:
 - **Turn Left:** `01 00 00 01 00 00 00 00`
 - **Turn Right:** `01 00 00 00 01 00 00 00`
 - **Lights:** `01 00 00 00 00 01 00 00`
-- **Turbo:** `01 00 00 00 00 00 00 01`
+- **Turbo:** `01 00 00 00 00 00 01 00`
 
-You can OR these values. For example, to drive forward while turning left, with both lights and turbo enabled, send `01 01 00 01 00 01 00 01`. When you want to stop turning left and just go forward, with only turbo on (and no lights), send `01 01 00 00 00 00 00 01`.
+You can OR these values. For example, to drive forward while turning left, with both lights and turbo enabled, send `01 01 00 01 00 01 01 00`. When you want to stop turning left and just go forward, with only turbo on (and no lights), send `01 01 00 00 00 00 01 00`.
 
 Lights and Turbo don't have switch on/off commands, they need to be continuously set to `01` in each packet in which they're supposed to be enabled.
 
